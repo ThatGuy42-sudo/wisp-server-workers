@@ -8,7 +8,7 @@ base_dir = "."
 
 [[rules]]
 type = "ESModule"
-globs = ["**/*.js"]
+globs = ["build/index.js"]
 fallthrough = true
 
 [build]
