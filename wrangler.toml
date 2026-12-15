@@ -4,7 +4,7 @@ main = "build/worker/shim.mjs"
 compatibility_date = "2023-12-01"
 
 no_bundle = true
-base_dir = "build"
+base_dir = "."
 
 [[rules]]
 type = "ESModule"
